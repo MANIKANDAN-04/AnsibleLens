@@ -2,7 +2,7 @@
 
 <img width="230" height="230" alt="image" src="https://github.com/user-attachments/assets/46d8a00c-6226-4a1f-b7d8-b8a333b022c8" />
 
-**AnsibleLens** is a powerful, serverless system monitoring solution that provides comprehensive infrastructure monitoring through Ansible SSH connections. It offers both desktop GUI and web interface capabilities, making it the perfect 2-in-1 monitoring tool for Linux environments.
+**AnsibleLens** is a powerful, agentless system monitoring solution that provides comprehensive infrastructure monitoring through Ansible SSH connections. It offers both desktop GUI and web interface capabilities, making it the perfect 2-in-1 monitoring tool for Linux environments.
 
 ## 🌟 Key Features
 
