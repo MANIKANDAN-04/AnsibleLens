@@ -1,6 +1,6 @@
-# 🔍 AnsibleLens - Universal Linux System Monitor
+# 🔍 AnsibleLens - Linux System Monitor
 
-![AnsibleLens Logo](images/ansible-lens-logo.png)
+<img width="230" height="230" alt="image" src="https://github.com/user-attachments/assets/46d8a00c-6226-4a1f-b7d8-b8a333b022c8" />
 
 **AnsibleLens** is a powerful, serverless system monitoring solution that provides comprehensive infrastructure monitoring through Ansible SSH connections. It offers both desktop GUI and web interface capabilities, making it the perfect 2-in-1 monitoring tool for Linux environments.
 
@@ -27,18 +27,12 @@
 ## 📸 Screenshots
 
 ### Desktop Interface
-![Desktop Interface - Filesystem Monitoring](images/desktop-filesystem.png)
-*Desktop Interface showing filesystem monitoring with threshold-based color coding*
-
-![Desktop Interface - Process Monitor](images/desktop-processes.png)
-*Desktop Interface displaying top CPU and memory processes*
+<img width="1494" height="982" alt="image" src="https://github.com/user-attachments/assets/3bb0e0ef-3758-4677-8fd2-88deef79b0a4" />
 
 ### Web Interface
-![Web Interface - Dashboard](images/web-dashboard.png)
-*Web Interface accessible at localhost:2424 with identical functionality*
+<img width="1662" height="1104" alt="image" src="https://github.com/user-attachments/assets/521ef2a5-ee9a-48ee-8365-c3ce3c1e1f36" />
 
-![Web Interface - Package Updates](images/web-updates.png)
-*Web Interface showing package update monitoring across multiple distributions*
+<img width="1662" height="1104" alt="image" src="https://github.com/user-attachments/assets/36707097-bc31-42c4-b83a-74d4e32fc946" />
 
 ## 🛠️ Installation
 
@@ -48,21 +42,21 @@ We provide ready-to-install packages for major Linux distributions and architect
 
 #### **Ubuntu/Debian (AMD64)**
 ```bash
-wget https://github.com/your-username/ansible-lens/releases/latest/download/ansible-lens_1.0.0_amd64.deb
+wget https://github.com/MANIKANDAN-04/AnsibleLens/raw/refs/heads/main/builds/ansible-lens_1.0.0_amd64.deb
 sudo dpkg -i ansible-lens_1.0.0_amd64.deb
 sudo apt-get install -f  # Fix dependencies if needed
 ```
 
 #### **Ubuntu/Debian (ARM64)**
 ```bash
-wget https://github.com/your-username/ansible-lens/releases/latest/download/ansible-lens_1.0.0_arm64.deb
+wget https://github.com/MANIKANDAN-04/AnsibleLens/raw/refs/heads/main/builds/ansible-lens_1.0.0_arm64.deb
 sudo dpkg -i ansible-lens_1.0.0_arm64.deb
 sudo apt-get install -f
 ```
 
 #### **RHEL/Fedora/CentOS (AMD64)**
 ```bash
-wget https://github.com/your-username/ansible-lens/releases/latest/download/ansible-lens-1.0.0-1.x86_64.rpm
+wget https://github.com/MANIKANDAN-04/AnsibleLens/raw/refs/heads/main/builds/ansible-lens-1.0.0-1.x86_64.rpm
 sudo rpm -i ansible-lens-1.0.0-1.x86_64.rpm
 # Or using dnf/yum
 sudo dnf install ansible-lens-1.0.0-1.x86_64.rpm
@@ -70,7 +64,7 @@ sudo dnf install ansible-lens-1.0.0-1.x86_64.rpm
 
 #### **RHEL/Fedora/CentOS (ARM64)**
 ```bash
-wget https://github.com/your-username/ansible-lens/releases/latest/download/ansible-lens-1.0.0-1.aarch64.rpm
+wget https://github.com/MANIKANDAN-04/AnsibleLens/raw/refs/heads/main/builds/ansible-lens-1.0.0-1.aarch64.rpm
 sudo rpm -i ansible-lens-1.0.0-1.aarch64.rpm
 ```
 
@@ -89,8 +83,8 @@ sudo rpm -i ansible-lens-1.0.0-1.aarch64.rpm
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/ansible-lens.git
-cd ansible-lens/AnsibleLens
+git clone https://github.com/MANIKANDAN-04/AnsibleLens.git
+cd AnsibleLens
 
 # Install Python dependencies
 pip3 install -r requirements.txt
@@ -191,7 +185,8 @@ ansible-lens --web --host 0.0.0.0 --port 8080
 
 ### 🌐 **Web Interface Features**
 
-![Web Interface Layout](images/web-layout.png)
+<img width="1662" height="1104" alt="image" src="https://github.com/user-attachments/assets/c68a7288-fa8a-417c-8d62-8dffb821e09a" />
+
 
 The web interface provides **identical functionality** to the desktop version with:
 
@@ -230,15 +225,11 @@ Both interfaces support configurable auto-refresh:
 - **Critical**: Default 90% (customizable)
 - **Warning**: Default 75% (customizable)
 
-![Filesystem Thresholds](images/filesystem-thresholds.png)
-
 #### **Process Thresholds**
 - **CPU High**: Default 50% (customizable)
 - **CPU Medium**: Default 20% (customizable)  
 - **Memory High**: Default 10% (customizable)
 - **Memory Medium**: Default 5% (customizable)
-
-![Process Thresholds](images/process-thresholds.png)
 
 ### 📤 **Data Export**
 
@@ -322,8 +313,6 @@ The application stores configuration in:
 
 ### 📁 **Filesystem Monitoring**
 
-![Filesystem Monitoring](images/filesystem-detailed.png)
-
 **Capabilities:**
 - Real-time disk usage monitoring
 - Customizable warning and critical thresholds
@@ -339,8 +328,6 @@ The application stores configuration in:
 - Network filesystems (NFS, CIFS)
 
 ### 📦 **System Updates Monitoring**
-
-![System Updates](images/system-updates.png)
 
 **Comprehensive Update Tracking:**
 - **All Available Updates**: Complete list of packages ready for update
@@ -360,8 +347,6 @@ The application stores configuration in:
 
 ### ⚙️ **Process Monitoring**
 
-![Process Monitoring](images/process-monitor.png)
-
 **Advanced CPU & Memory Monitoring:**
 - **Top CPU Processes**: Real-time tracking of highest CPU consuming processes
 - **Top Memory Processes**: Live monitoring of memory-intensive applications
@@ -379,76 +364,6 @@ The application stores configuration in:
 - **Resource Usage**: Accurate CPU and memory percentage tracking
 - **Command Information**: Full command details with truncation for readability
 - **Cross-Platform**: Consistent process parsing across all supported distributions
-
-## 🛠️ Building from Source
-
-### 📦 **Build System**
-
-The project includes a comprehensive Docker-based build system for creating packages:
-
-```bash
-cd ansible-lens-build
-
-# Build all packages for all platforms
-./scripts/build-all-docker.sh
-
-# Packages will be generated in dist/ directory:
-# - ansible-lens_1.0.0_amd64.deb
-# - ansible-lens_1.0.0_arm64.deb  
-# - ansible-lens-1.0.0-1.x86_64.rpm
-# - ansible-lens-1.0.0-1.aarch64.rpm
-```
-
-### 🏗️ **Build Requirements**
-
-- Docker with buildx support
-- QEMU emulation (for cross-platform builds)
-- 2GB+ available disk space
-
-### 🎯 **Custom Builds**
-
-```bash
-# Build specific platform
-cd docker/ubuntu-amd64
-docker build -t ansible-lens-ubuntu .
-
-# Build with custom version
-export VERSION=1.1.0
-./scripts/build-all-docker.sh
-```
-
-## 🤝 Contributing
-
-We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for details.
-
-### 🐛 **Reporting Issues**
-
-When reporting issues, please include:
-- Operating system and version
-- AnsibleLens version
-- Ansible version
-- Error messages or screenshots
-- Steps to reproduce
-
-### 💡 **Feature Requests**
-
-We're always looking to improve! Suggestions for:
-- New monitoring metrics
-- Additional distribution support
-- UI enhancements
-- Performance improvements
-
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Ansible Community**: For the powerful automation framework
-- **Tkinter**: For the desktop GUI framework
-- **Python Community**: For the excellent libraries and tools
-- **Linux Distributions**: For consistent package management interfaces
-
 
 ## 🎯 Quick Reference
 
